@@ -1,0 +1,77 @@
+# transpocode
+
+End-to-end public-bus ticketing analysis — seven days of real ticket-machine data turned into seven linked modules, cleaned in Python and visualized in Power BI, with route/stage geography mapped by a transportation-engineering partner.
+
+---
+
+## Project Overview
+
+This project analyzes one week (01–07 September 2025) of raw ticket-machine exports from a public bus operator. Each ticket row captures the depot, fleet, route, trip, fare, passenger/luggage counts, schedule, and stage-level origin/destination for a single sale. Starting from that raw data, we built seven analytical modules — each with its own cleaned dataset and Power BI dashboard — covering demand, performance, revenue, timing, and network structure, plus a geospatial layer mapping routes and stages.
+
+---
+
+## Objectives
+
+This project answers questions such as:
+
+- Which routes and service types carry the highest passenger demand?
+- How does performance compare across depots?
+- Which trips are over/under-performing on load and revenue?
+- Where do passengers board and alight most — which stages see the heaviest movement?
+- How much revenue comes from fares vs. luggage, and how does it vary by route?
+- How does demand shift by time of day and day of the week?
+- What does the underlying route/service network actually look like?
+
+---
+
+## Dataset
+
+**Source:** Daily ticket-machine exports, `Ticket-Data-2025-09-01.csv` … `Ticket-Data-2025-09-07.csv` (7 files, one per day).
+
+**Columns:** `id, depot_code, depot, fleet_no, route_service_type, trip_no, ticket_no, time, ticket_type, source, destination, passenger_count, luggage_count, passenger_amount, luggage_amount, schedule_no, payment_type, direction, Trip_Origin, Trip_Destination, total_ticket_amount, KM, operating_days, from_stage, to_stage`
+
+**Reference data:** `bus_stop_coordinates.xlsx`, `direction_and_stops.xlsx` — used for the stage/route-level geospatial work.
+
+---
+
+## Tools & Tech Stack
+[![Python](https://img.shields.io/badge/Python-Pandas-blue?logo=python)]()
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-yellow?logo=powerbi)]()
+[![Status](https://img.shields.io/badge/Status-In%20Progress-orange)]()
+
+- **Python (pandas)** — ingestion, cleaning, and per-module dataset construction
+- **Power BI Desktop** — one dashboard per module
+- **Geospatial mapping** — route/stage visualization (in progress)
+
+---
+
+## Repository Structure
+
+```
+transpocode/
+├── Python/                 # Cleaning & module-building scripts
+├── Cleaned Datasets/
+│   ├── Module_A/ … Module_G/
+├── Power BI/
+│   ├── Module_A/ … Module_G/
+├── Reference Data/          # bus_stop_coordinates.xlsx, direction_and_stops.xlsx
+├── Maps/                    # Geospatial partner's work
+└── README.md
+```
+
+---
+
+## Overall Project Outcome
+
+[Fill in once all seven modules and the map layer are finished — one paragraph summarizing what the full analysis shows about the network as a whole.]
+
+---
+
+## Authors
+
+**[Your name]** — BSc IT | Data cleaning, Python pipelines, Power BI dashboards
+
+**[Partner's name]** — ME Transportation Engineering | Route & stage map visualization
+
+Portfolio: https://transpocode.neocities.org/
+Code: https://github.com/transpocode/data-of-realtime-transportation

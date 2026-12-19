@@ -1,0 +1,36 @@
+# --- Raw / intermediate data (keep these local, not in GitHub) ---
+imported datasets/
+PBIs/
+*.tmp
+~$*
+
+# If you decide the raw daily ticket exports shouldn't be public,
+# ignore them and only commit the cleaned, module-level outputs:
+# Ticket-Data-2025-09-*.csv
+
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- Power BI ---
+# .pbix files are binary and can get large fast (GitHub's hard limit is
+# 100 MB/file, and it warns above 50 MB). If any dashboard is near/over
+# that, either use Git LFS for it or keep it out of Git and link to a
+# Power BI Service / published-to-web embed instead. Uncomment to exclude
+# all .pbix from version control:
+# *.pbix
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- Excel lock files ---
+~$*.xlsx
+~$*.xlsm
