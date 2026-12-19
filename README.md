@@ -119,6 +119,27 @@ Understand boarding and alighting patterns at the stage level (`from_stage`/`to_
 
 ---
 
+# Module E — Revenue & Fare Performance
+[![Python](https://img.shields.io/badge/Python-Cleaning-blue?logo=python)]()
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)]()
+
+### Objective
+Break down revenue by fare type, luggage charges, payment type, and route.
+
+### Tasks Completed
+- Split `total_ticket_amount` into `passenger_amount` vs `luggage_amount`.
+- Aggregated by `payment_type` and `ticket_type`.
+
+### Dashboard Features
+- Revenue KPI cards (total, fare, luggage)
+- Revenue by payment type
+- Revenue by route/depot
+
+### Key Insights
+- [Fill in — e.g. share of revenue from luggage, cash vs. digital payment split]
+
+---
+
 ## Tools & Tech Stack
 [![Python](https://img.shields.io/badge/Python-Pandas-blue?logo=python)]()
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-yellow?logo=powerbi)]()
