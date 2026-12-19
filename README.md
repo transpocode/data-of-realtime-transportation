@@ -34,6 +34,28 @@ This project answers questions such as:
 
 ---
 
+# Module A — Route-wise Passenger Demand
+[![Python](https://img.shields.io/badge/Python-Cleaning-blue?logo=python)]()
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)]()
+
+### Objective
+Identify which routes and service types carry the most passengers, and where demand is concentrated.
+
+### Tasks Completed
+- Parsed and cleaned 7 days of raw ticket exports with pandas.
+- Aggregated passenger counts by route, service type, and day.
+- Built a route-level demand table as the dashboard source.
+
+### Dashboard Features
+- Demand by route (ranked)
+- Demand by service type
+- Day-over-day route comparison
+
+### Key Insights
+- [Fill in after reviewing the dashboard — e.g. top 3 routes by volume, any surprising gaps]
+
+---
+
 ## Tools & Tech Stack
 [![Python](https://img.shields.io/badge/Python-Pandas-blue?logo=python)]()
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-yellow?logo=powerbi)]()
