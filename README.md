@@ -161,6 +161,26 @@ Analyze how demand shifts by time of day and day of the week.
 
 ---
 
+# Module G — Service & Route Structure
+[![Python](https://img.shields.io/badge/Python-Cleaning-blue?logo=python)]()
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)]()
+
+### Objective
+Map out the underlying route and service network — schedules, operating days, and service types.
+
+### Tasks Completed
+- Built a route/schedule reference table from `schedule_no`, `operating_days`, and `route_service_type`.
+
+### Dashboard Features
+- Route network overview
+- Schedule/operating-days matrix
+- Service-type distribution
+
+### Key Insights
+- [Fill in — e.g. how many distinct routes/schedules operate daily vs. weekly]
+
+---
+
 ## Tools & Tech Stack
 [![Python](https://img.shields.io/badge/Python-Pandas-blue?logo=python)]()
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-yellow?logo=powerbi)]()
