@@ -77,6 +77,27 @@ Compare operational and revenue performance across depots.
 
 ---
 
+# Module C — Trip-wise Performance
+[![Python](https://img.shields.io/badge/Python-Cleaning-blue?logo=python)]()
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)]()
+
+### Objective
+Evaluate individual trips on load, revenue, and efficiency (revenue per KM).
+
+### Tasks Completed
+- Aggregated to trip level using `trip_no`, `schedule_no`, and `KM`.
+- Derived revenue-per-KM and load-per-trip metrics.
+
+### Dashboard Features
+- Top/bottom trips by load and revenue
+- Revenue-per-KM distribution
+- Trip performance by route
+
+### Key Insights
+- [Fill in — e.g. underperforming trips worth rescheduling]
+
+---
+
 ## Tools & Tech Stack
 [![Python](https://img.shields.io/badge/Python-Pandas-blue?logo=python)]()
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-yellow?logo=powerbi)]()
