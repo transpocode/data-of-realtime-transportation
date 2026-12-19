@@ -140,6 +140,27 @@ Break down revenue by fare type, luggage charges, payment type, and route.
 
 ---
 
+# Module F — Temporal Passenger Demand
+[![Python](https://img.shields.io/badge/Python-Cleaning-blue?logo=python)]()
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)]()
+
+### Objective
+Analyze how demand shifts by time of day and day of the week.
+
+### Tasks Completed
+- Parsed the `time` column into hour-of-day buckets.
+- Aggregated passenger counts by hour and by day across the 7-day window.
+
+### Dashboard Features
+- Hourly demand curve
+- Day-of-week comparison
+- Peak-hour identification by route
+
+### Key Insights
+- [Fill in — e.g. morning vs. evening peak patterns]
+
+---
+
 ## Tools & Tech Stack
 [![Python](https://img.shields.io/badge/Python-Pandas-blue?logo=python)]()
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-yellow?logo=powerbi)]()
