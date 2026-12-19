@@ -56,6 +56,27 @@ Identify which routes and service types carry the most passengers, and where dem
 
 ---
 
+# Module B — Depot-wise Performance
+[![Python](https://img.shields.io/badge/Python-Cleaning-blue?logo=python)]()
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)]()
+
+### Objective
+Compare operational and revenue performance across depots.
+
+### Tasks Completed
+- Grouped ticket data by `depot_code`/`depot`.
+- Calculated per-depot passenger volume, revenue, and trip counts.
+
+### Dashboard Features
+- Depot KPI cards (passengers, revenue, trips)
+- Depot comparison chart
+- Fleet-level breakdown within depot
+
+### Key Insights
+- [Fill in — e.g. highest/lowest performing depot and why]
+
+---
+
 ## Tools & Tech Stack
 [![Python](https://img.shields.io/badge/Python-Pandas-blue?logo=python)]()
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-yellow?logo=powerbi)]()
