@@ -98,6 +98,27 @@ Evaluate individual trips on load, revenue, and efficiency (revenue per KM).
 
 ---
 
+# Module D — Stage-wise Passenger Movement
+[![Python](https://img.shields.io/badge/Python-Cleaning-blue?logo=python)]()
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)]()
+
+### Objective
+Understand boarding and alighting patterns at the stage level (`from_stage`/`to_stage`).
+
+### Tasks Completed
+- Built an origin–destination table at stage granularity.
+- Joined with `bus_stop_coordinates.xlsx` / `direction_and_stops.xlsx` for the map layer.
+
+### Dashboard Features
+- Boarding/alighting volume by stage
+- Stage-to-stage flow
+- Map view (geospatial partner contribution)
+
+### Key Insights
+- [Fill in — e.g. busiest boarding stages]
+
+---
+
 ## Tools & Tech Stack
 [![Python](https://img.shields.io/badge/Python-Pandas-blue?logo=python)]()
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-yellow?logo=powerbi)]()
